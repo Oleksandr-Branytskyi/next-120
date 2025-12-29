@@ -9,10 +9,7 @@ function Header() {
             <Link href="/"> Home</Link>
           </li>
           <li className={css.navigation_element}>
-            <Link href="/about">About</Link>
-          </li>
-          <li className={css.navigation_element}>
-            <Link href="/control-panel">Control Penel</Link>
+            <Link href="/todos">Todos</Link>
           </li>
         </ul>
       </nav>
